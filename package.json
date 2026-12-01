@@ -1,0 +1,11 @@
+{
+  "name": "ip-generator-sorter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "generate": "node generator.js",
+    "sort:asc": "node sorter.js asc",
+    "sort:desc": "node sorter.js desc"
+  }
+}
